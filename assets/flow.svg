@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-labelledby="title desc">
+  <title id="title">How My AI Memory Library works</title>
+  <desc id="desc">A conversation saves a Markdown note in your private GitHub repository. A later conversation reads that note.</desc>
+  <rect width="900" height="200" rx="20" fill="#0c2445"/>
+  <g fill="#fff8ed" font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="52" width="225" height="96" rx="16" fill="#16436b"/>
+    <text x="142" y="94" font-size="21" font-weight="700">Conversation A</text>
+    <text x="142" y="122" font-size="16">Save this finding</text>
+    <rect x="337" y="35" width="225" height="130" rx="16" fill="#156d72"/>
+    <text x="449" y="79" font-size="21" font-weight="700">Your private repo</text>
+    <text x="449" y="108" font-size="17">Markdown notes</text>
+    <text x="449" y="134" font-size="15">Readable and portable</text>
+    <rect x="645" y="52" width="225" height="96" rx="16" fill="#16436b"/>
+    <text x="757" y="94" font-size="21" font-weight="700">Conversation B</text>
+    <text x="757" y="122" font-size="16">Find that finding</text>
+  </g>
+  <g fill="none" stroke="#69d5c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 100h49m-12-10 12 10-12 10"/>
+    <path d="M577 100h49m-12-10 12 10-12 10"/>
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 # Roadmap
 
 - Prove onboarding with people new to GitHub and record real setup times.
-- Add verified instructions for other assistants only after testing their current read and write tools.
+- Run live read and write tests for each assistant and device as those accounts become available. Keep documented capabilities separate from tested ones.
 - Improve search ranking only if ordinary users struggle to find notes with exact words.
 - Consider an optional dashboard if there is a clear need for browsing and editing outside AI conversations.
 
