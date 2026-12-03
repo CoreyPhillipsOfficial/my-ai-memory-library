@@ -27,13 +27,13 @@ The generated index stores words and summaries, so it is private data too. A rep
 
 This repository's Codex connection has supported file reads and writes. That is an observed capability of that connection, not a guarantee for every Codex plan or surface. [OpenAI describes Codex as the route for writing to GitHub](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt).
 
-## ChatGPT: native reading, manual saving
+## ChatGPT: read, and write when the plugin allows it
 
-1. In ChatGPT, go to **Settings → Plugins → GitHub** when available. Authorize only the new private library. GitHub availability varies by plan and chat surface.
+1. In ChatGPT, go to **Settings → Plugins → GitHub** when available. Authorize only the new private library. GitHub availability varies by plan, workspace, and chat surface.
 2. Paste the instructions above. Ask ChatGPT to find a note and cite its repository path.
-3. To archive, ask it to draft the note in Markdown. Save the draft in GitHub using the manual path below, then ask ChatGPT to read the saved file in a new chat.
+3. If the GitHub plugin offers file write actions in your chat, ask it to save the fictional test note and read the saved file back. If no write action is available, ask for a complete Markdown draft, save it in GitHub using the manual path below, then ask ChatGPT to read it in a new chat.
 
-The [standard ChatGPT GitHub connection is read-only](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt). A draft in chat is not saved.
+OpenAI [documents live repository reading](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) and lists its newer [GitHub plugin as write-capable](https://openai.com/business/plugins/github/). The file actions available to you depend on your plan and workspace settings. This project's Codex GitHub connection has passed a private file write and read-back test; that does not verify every ChatGPT surface. A draft in chat is not saved.
 
 ## Claude: selected files, manual saving
 
@@ -46,7 +46,7 @@ The [standard ChatGPT GitHub connection is read-only](https://help.openai.com/en
 
 ## Gemini: desktop snapshot, manual saving
 
-1. On a computer, open Gemini in a browser. Use **Add file → More uploads → Import code**, enter the private repository URL, and link GitHub if prompted.
+1. On a computer, open Gemini in a browser. Google's GitHub import requires **Keep Activity** on; review that privacy setting before connecting private notes. Use **Add file → More uploads → Import code**, enter the private repository URL, and link GitHub if prompted.
 2. Paste the instructions above and ask about an imported note. Ask Gemini for a complete draft when archiving, then save it with the manual path.
 3. Import the repository again after a note changes. Confirm Gemini can read the new file before relying on its answer.
 
@@ -63,6 +63,6 @@ The assistant can also draft an update. Open the existing note in GitHub, use it
 
 ## Other assistants and MCP
 
-An assistant with a live repository connector can use the same instructions if it can read individual files. To automate saving, its connection must also support repository file writes and a read-back check. [GitHub's official MCP server](https://github.com/github/github-mcp-server) is an option for technical users; it adds credential and configuration work and is not part of the browser-only setup. Scope any credential to one private library and the minimum contents permissions. Never paste a token into a chat or note.
+An assistant with a live repository connector can use the same instructions if it can read individual files. To automate saving, its connection must also support repository file writes and a read-back check. [GitHub's official remote MCP server](https://github.com/github/github-mcp-server) can provide read and write tools to compatible clients. Some hosts support OAuth in a browser; others require a token or local configuration. Check the host's tool list and repository permissions before granting access. MCP is an optional route for technical users, not part of the browser-only setup. Never paste a token into a chat or note.
 
 Do not assume a connector is live just because it can import a repository. Ask for the content of a newly saved fictional note in a new chat to verify freshness.
