@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Clarified what ChatGPT, Codex, Claude, and Gemini can read or write, with copyable setup instructions and a manual saving path.
+- Added privacy-first adoption guidance and a direct link to the downloadable release package.
+- Prevented release tags from triggering the branch-only index rebuild workflow.
+
 ## 0.1.0
 
 - First public template for private, Markdown-based AI memory libraries.
