@@ -1,0 +1,25 @@
+name: Attach release archive
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.release.tag_name }}
+          persist-credentials: false
+      - name: Package tagged source
+        run: |
+          git archive --format=zip --prefix=my-ai-memory-library/ HEAD -o my-ai-memory-library.zip
+          sha256sum my-ai-memory-library.zip > my-ai-memory-library.zip.sha256
+      - name: Attach archive and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" my-ai-memory-library.zip my-ai-memory-library.zip.sha256
