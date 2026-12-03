@@ -2,6 +2,7 @@ name: Rebuild knowledge index
 
 on:
   push:
+    branches: ['**']
     paths:
       - 'notes/**'
   workflow_dispatch:
@@ -15,6 +16,7 @@ concurrency:
 
 jobs:
   rebuild:
+    if: startsWith(github.ref, 'refs/heads/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
