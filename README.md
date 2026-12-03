@@ -10,10 +10,6 @@ AI chats are easy to lose and hard to move between providers. My AI Memory Libra
 
 There is no app to host, database to maintain, or AI subscription required by this template. Your assistant's own plan and GitHub access may affect what it can do.
 
-![My AI Memory Library preview](assets/social-preview.png)
-
-![A conversation saves a note in your private repository; another conversation reads it](assets/flow.svg)
-
 ## Start in your browser
 
 1. Click **[Use this template](https://github.com/new?template_name=my-ai-memory-library&template_owner=CoreyPhillipsOfficial)**. Choose a name, set visibility to **Private**, and create your repository. Keep **Include all branches** off if GitHub offers it. A template starts with fresh history; do not fork a repository containing personal notes.
@@ -26,12 +22,16 @@ This is a browser-only setup path. The exact time and available buttons depend o
 ### Assistant support
 
 - **Codex with a GitHub write connection:** Can save and retrieve notes when file write tools are available. Check your connection's repository access and do the test above.
-- **ChatGPT's standard GitHub connection:** Reads permitted repository files. It does not write them. Use it to retrieve notes and use GitHub's web editor to save drafts.
+- **ChatGPT:** The standard GitHub connection reads permitted repository files. Where the newer GitHub plugin offers file write actions, test a harmless save and read-back. Otherwise, use GitHub's web editor to save drafts.
 - **Claude's GitHub integration:** Adds selected repository files to chats or projects for reading. Refresh its sync after a change. The documented integration does not provide a repository file write step; use the web editor for saving.
 - **Gemini web app:** Can import a private GitHub repository on desktop, but the import is a snapshot and cannot write. Reimport after changes. GitHub import is unavailable on mobile. Use the web editor to save drafts.
 - **Other assistants:** If they have repository read and write tools, use the same instructions and test a harmless note. If they only read files, use the draft and web editor path.
 
 These are documented capabilities, not a claim that every account or mobile surface has been tested. See [assistant setup and sources](docs/ASSISTANTS.md) for steps and limitations.
+
+![A conversation saves a note in your private repository; another conversation reads it](assets/flow.svg)
+
+If this project helps you, [star the repository](https://github.com/CoreyPhillipsOfficial/my-ai-memory-library). Stars help other people find it. You can also [download the latest release package](https://github.com/CoreyPhillipsOfficial/my-ai-memory-library/releases/latest/download/my-ai-memory-library.zip), though **Use this template** is the easiest way to start a private library.
 
 ## Use it in a conversation
 
@@ -64,3 +64,5 @@ npm run index
 The builder has no runtime dependencies. See [contributing](CONTRIBUTING.md), [security policy](SECURITY.md), [changelog](CHANGELOG.md), and [license](LICENSE). MIT licensed.
 
 Want to show the workflow to someone else? Use the [fictional one-minute demo script](docs/DEMO.md).
+
+Maintainers can use [GitHub's built-in adoption signals](docs/ADOPTION.md) without tracking people who create private libraries.
