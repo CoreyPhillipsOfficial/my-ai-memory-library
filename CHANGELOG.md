@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add proactive, relevance-based retrieval to the assistant instructions and setup guide, with a fictional behavior test and clear access, freshness and privacy limitations. No new software or dependencies.
+
 ## 0.1.1
 
 - Clarified what ChatGPT, Codex, Claude, and Gemini can read or write, with copyable setup instructions and a manual saving path.
